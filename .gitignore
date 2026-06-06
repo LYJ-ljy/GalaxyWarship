@@ -1,0 +1,76 @@
+# ============================================
+# Unity .gitignore
+# 参考: https://github.com/github/gitignore/blob/main/Unity.gitignore
+# ============================================
+
+# ---------- Unity 自动生成 ----------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Uu]ser[Ss]ettings/
+
+# ---------- 构建产物 ----------
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+*.exe
+
+# ---------- Visual Studio / Rider ----------
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DotSettings.user
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ---------- OS 系统文件 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.blend1
+*.blend1.meta
+
+# ---------- Unity 崩溃/杂项 ----------
+sysinfo.txt
+mono_crash.*
+crashlytics-build.properties
+
+# ---------- 本项目额外忽略 ----------
+# 构建输出目录
+/GalaxyWarship Demo/
+
+# 发行版压缩包
+*.zip
+*.rar
+*.7z
+
+# Visual Studio 缓存
+/.vsconfig
+
+# 临时文件
+*.log
